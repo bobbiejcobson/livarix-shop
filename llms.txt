@@ -1,0 +1,29 @@
+# Livarix Buyer's Guide
+
+> Independent buyer's guide to Livarix, a liver support dietary supplement, covering bundle prices, bonuses, shipping and refunds. Affiliate-funded; not the vendor. Facts checked 1 December 2026.
+
+## Key facts
+- Two capsules daily; 60 capsules per bottle.
+- No published allergen statement.
+- Sold online via the official website with BuyGoods checkout.
+- Refunds: 60 days, all bottles (even empty) returned at the buyer's cost; processed 3–5 business days after receipt.
+- No clinical trial of the finished product was found for shoppers to review.
+- Label lines (per serving): Turmeric Powder (root) 300 mg; Beet Root Powder 200 mg; Dandelion Powder (leaf) 100 mg; Artichoke Extract (5% cynarin) 50 mg; Ginger Powder (root) 50 mg; Milk Thistle Powder 50 mg; Alfalfa Powder (leaf) 20 mg; L-Cysteine HCl 10 mg
+- Prices per order page: Basic · 2 Bottles $79/bottle, total $158 (Shipping fee at checkout), Best Value · 6 Bottles $49/bottle, total $294 (Free US shipping + 3 bonus books), Standard · 3 Bottles $69/bottle, total $207 (Shipping fee at checkout)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://livarix-shop.vercel.app/): overview and product information
+- [Benefits](https://livarix-shop.vercel.app/#benefits)
+- [How It Works](https://livarix-shop.vercel.app/#how-it-works)
+- [Ingredients](https://livarix-shop.vercel.app/#ingredients)
+- [Pricing](https://livarix-shop.vercel.app/#pricing)
+- [FAQ](https://livarix-shop.vercel.app/#faqs)
+- [Sources](https://livarix-shop.vercel.app/#sources): educational resources
+- [Privacy Policy](https://livarix-shop.vercel.app/privacy-policy/)
+- [Terms of Use](https://livarix-shop.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://livarix-shop.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://livarix-shop.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://livarix-shop.vercel.app/shipping-policy/)
+- [Refund Policy](https://livarix-shop.vercel.app/refund-policy/)
